@@ -1,4 +1,4 @@
-# TokenGraph results and evidence
+# Results and evidence
 
 | Test | Evidence available |
 |---|---|

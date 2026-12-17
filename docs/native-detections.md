@@ -1,4 +1,4 @@
-# Investigate Microsoft 365 logs with TokenGraph
+# Investigate Microsoft 365 logs
 
 Use the four rules with a single organization's Microsoft Sentinel workspace. Each returns a UTC event time, an account, and a source record ID. The query and its schedule live together in each `rule.yaml`. Azure Log Analytics executed the rules on labeled fixtures. A capture from a connected lab tenant is the next evidence milestone. [Evaluation](evaluation.md)
 

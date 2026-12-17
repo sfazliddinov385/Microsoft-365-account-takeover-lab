@@ -1,4 +1,4 @@
-# TokenGraph V3 Azure validation
+# Azure validation
 
 All four detection queries returned exactly one expected finding on synthetic records stored in the `log-tokengraph-v3` Azure Log Analytics workspace. The two runs covered 40 records in total.
 

@@ -1,4 +1,4 @@
-name: TokenGraph checks
+name: Checks
 on:
   push:
   pull_request:

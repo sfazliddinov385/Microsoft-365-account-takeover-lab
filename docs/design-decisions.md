@@ -1,4 +1,4 @@
-# Why TokenGraph works this way
+# Why the lab works this way
 
 | Decision | Reason and tradeoff |
 |---|---|

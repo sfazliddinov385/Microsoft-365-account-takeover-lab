@@ -2,9 +2,9 @@
 
 Can an investigator remove one app credential and keep the app working with another? On December 3, 2026, both credentials could read the same lab app through Microsoft Graph. After the investigator deleted `REMOVE-2`, Entra rejected its next token request. `KEEP-2` could still read the app.
 
-## What TokenGraph detected
+## What the lab detected
 
-TokenGraph's KQL ran in Azure Log Analytics against the stored Scenario B replay. Two successful sign-ins used session `S-B` on different networks four minutes apart. The query joined the session to three later audit records. `AUD-B1` registered a device, `AUD-B2` added an MFA method, and `AUD-B3` added the app credential `KEY-B`. That last record prompted the live test below. [Query in screenshot 04](queries/session-changes-replay.kql) · [Scenario B records](../tokengraph/fixtures/scenario_b.json)
+The lab's KQL ran in Azure Log Analytics against the stored Scenario B replay. Two successful sign-ins used session `S-B` on different networks four minutes apart. The query joined the session to three later audit records. `AUD-B1` registered a device, `AUD-B2` added an MFA method, and `AUD-B3` added the app credential `KEY-B`. That last record prompted the live test below. [Query in screenshot 04](queries/session-changes-replay.kql) · [Scenario B records](../tokengraph/fixtures/scenario_b.json)
 
 ![Azure Log Analytics results linking session S-B to DEVICE-B, FACTOR-B and KEY-B](evidence/04-azure-session-detection.png)
 
@@ -37,7 +37,7 @@ Two successful events in the personal lab's Entra audit log have the same activi
 
 The two JSON files contain selected fields copied from the portal's Activity, Target(s), and Modified Properties views. The timestamps were converted from Central time to UTC. Each file preserves the original order and text of both key lists. The files include public lab key identifiers and omit the operator's personal details. The screenshot above shows the removal record.
 
-After installing TokenGraph, run these commands in PowerShell from the repository root. The same three IDs apply to both records.
+After installing the package, run these commands in PowerShell from the repository root. The same three IDs apply to both records.
 
 ```powershell
 $keys = @(

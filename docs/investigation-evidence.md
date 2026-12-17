@@ -1,4 +1,4 @@
-# TokenGraph investigation evidence
+# Investigation evidence
 
 On December 3, 2026, Azure Log Analytics ran the four investigations below against the lab’s stored records. The accounts and incident events in those records are synthetic. The credential removal in case B was a separate action on a real Microsoft Entra app.
 
@@ -19,7 +19,7 @@ Azure returned one row for Alex’s mailbox. `EMAIL-101` was the phishing click,
 
 ## B. Shared app
 
-Two sign-ins used the same session four minutes apart. TokenGraph linked the session to a device, a verification method, and an app credential. Signing out left those three access paths open in the model. The stored usage record shows why targeted cleanup spared the app’s users. All 120 modeled users used `KEY-PROD`. Zero used `KEY-B`. [Azure detection screenshot](evidence/04-azure-session-detection.png) · [Incident report](evidence/case-reports/shared-app.md)
+Two sign-ins used the same session four minutes apart. The lab linked the session to a device, a verification method, and an app credential. Signing out left those three access paths open in the model. The stored usage record shows why targeted cleanup spared the app’s users. All 120 modeled users used `KEY-PROD`. Zero used `KEY-B`. [Azure detection screenshot](evidence/04-azure-session-detection.png) · [Incident report](evidence/case-reports/shared-app.md)
 
 ![Azure Log Analytics displays snapshot SNAP-B with 120 users on the existing key and zero on the added key.](evidence/credential-usage.jpg)
 
@@ -53,6 +53,6 @@ The workspace queries above read `TokenGraphMailbox_CL` or `TokenGraphReplay_CL`
 
 ## Incident reports and tickets
 
-TokenGraph exported four incident packets. Each contains the source evidence, a short report, a ticket in JSON, proposed actions, and PowerShell for review. The runner submitted all four tickets to a **local ServiceNow-compatible test server**. Each submission returned HTTP 201 and each readback returned HTTP 200. [Four delivery receipts](evidence/tool-output/ticket-receipts.json) · [Read all four case reports](evidence/case-reports) · [GitHub Actions handoff step](https://github.com/sfazliddinov385/TokenGraph-V3/actions/runs/47180999938/job/144519923178#step:12:1)
+The lab exported four incident packets. Each contains the source evidence, a short report, a ticket in JSON, proposed actions, and PowerShell for review. The runner submitted all four tickets to a **local ServiceNow-compatible test server**. Each submission returned HTTP 201 and each readback returned HTTP 200. [Four delivery receipts](evidence/tool-output/ticket-receipts.json) · [Read all four case reports](evidence/case-reports) · [GitHub Actions handoff step](https://github.com/sfazliddinov385/TokenGraph-V3/actions/runs/47180999938/job/144519923178#step:12:1)
 
 Current Python and policy checks run for each pull request. The files under [tool output](evidence/tool-output/) preserve the original lab results. [Current checks](https://github.com/sfazliddinov385/TokenGraph-V3/actions/workflows/ci.yml) · [Windows setup](local-lab.md#run-it-on-windows)

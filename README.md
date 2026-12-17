@@ -1,8 +1,8 @@
-# TokenGraph
+# Microsoft 365 account takeover lab
 
-[![TokenGraph checks](https://github.com/sfazliddinov385/TokenGraph-V3/actions/workflows/ci.yml/badge.svg)](https://github.com/sfazliddinov385/TokenGraph-V3/actions/workflows/ci.yml)
+[![Checks](https://github.com/sfazliddinov385/TokenGraph/actions/workflows/ci.yml/badge.svg)](https://github.com/sfazliddinov385/TokenGraph/actions/workflows/ci.yml)
 
-TokenGraph helps a security analyst investigate a possible Microsoft 365 account takeover. It links suspicious sign-ins to mailbox changes, newly added credentials, and activity after sign-out. Each finding includes the IDs of the records that triggered it.
+This lab helps a security analyst investigate a possible Microsoft 365 account takeover. It links suspicious sign-ins to mailbox changes, newly added credentials, and activity after sign-out. Each finding includes the IDs of the records that triggered it.
 
 [![Azure Log Analytics shows the three changes linked to session S-B.](docs/evidence/04-azure-session-detection.png)](docs/evidence/04-azure-session-detection.png)
 

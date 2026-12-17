@@ -1,4 +1,4 @@
-# Run the local TokenGraph investigations
+# Run the local investigations
 
 The examples below use the bundled fixtures. The incident report and the policy experiments are reproducible locally.
 
