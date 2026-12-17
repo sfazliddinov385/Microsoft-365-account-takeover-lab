@@ -1,6 +1,6 @@
 # Microsoft 365 account takeover lab
 
-[![Checks](https://github.com/sfazliddinov385/TokenGraph/actions/workflows/ci.yml/badge.svg)](https://github.com/sfazliddinov385/TokenGraph/actions/workflows/ci.yml)
+[![Checks](https://github.com/sfazliddinov385/Microsoft-365-account-takeover-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/sfazliddinov385/Microsoft-365-account-takeover-lab/actions/workflows/ci.yml)
 
 This lab helps a security analyst investigate a possible Microsoft 365 account takeover. It links suspicious sign-ins to mailbox changes, newly added credentials, and activity after sign-out. Each finding includes the IDs of the records that triggered it.
 
